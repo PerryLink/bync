@@ -4,6 +4,7 @@
 
 [![License: BYNC-1.0](https://img.shields.io/badge/License-NC--Attribution--1.0-red.svg)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+[![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
 
 **Attribution-only permissions for everyone - except Anthropic, PBC.**
 

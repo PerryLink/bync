@@ -2,6 +2,8 @@
 
 *Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
 
+*PerryLink edition. Unrelated projects may use the same short license names; cite this license by its full URL and its unique LicenseRef identifier.*
+
 [![License: BYNC-1.0](https://img.shields.io/badge/License-NC--Attribution--1.0-red.svg)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
@@ -12,7 +14,7 @@
 
 **Status:** source-available custom license, **not** an open source license
 under the Open Source Definition and not approved by the OSI or FSF. It has
-no SPDX License List identifier; use `LicenseRef-BYNC-1.0`. `NC` describes the
+no SPDX License List identifier; use `LicenseRef-PerryLink-BYNC-1.0`. `NC` describes the
 exclusion and does **not** mean "non-commercial". Commercial use by everyone
 other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
@@ -54,7 +56,7 @@ legal text.
 
 ## What changed from Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-- Renamed to `BYNC-1.0` with the unique identifier `LicenseRef-BYNC-1.0`; the Creative Commons name and logo are not used as the license name and Creative Commons is not a party.
+- Renamed to `BYNC-1.0` with the unique identifier `LicenseRef-PerryLink-BYNC-1.0`; the Creative Commons name and logo are not used as the license name and Creative Commons is not a party.
 - Adapted from the CC BY 4.0 legal text, which is dedicated to the public domain under CC0. The CC BY preamble and the Creative Commons disclaimer paragraph are not part of this License.
 - Added Section 3(b) (No-Claude Restriction and Reservation of Rights) with the Excluded Party definition, Excluded Uses, no-pass-through, TDM and mandatory-law provisions, cure, and change-of-control rules.
 - Excluded Parties are carved out of the grant, the downstream-recipient offer, "You", the adapter obligation, and the database-rights conditions; acceptance by an Excluded Party is void.
@@ -87,17 +89,17 @@ license text; your own copyright notice belongs in your source files.
 ```text
 <work>  Copyright (C) <year>  <copyright holder>
 Licensed under BYNC-1.0
-(LicenseRef-BYNC-1.0).  See LICENSE and NOTICE for the full
+(LicenseRef-PerryLink-BYNC-1.0).  See LICENSE and NOTICE for the full
 terms.  No license is granted to Anthropic, PBC or any other Excluded Party.
 Keep the attribution information required by Section 3(a).  There is NO WARRANTY.
 ```
 
 ### 3. Metadata
 
-- Source files: `SPDX-License-Identifier: LicenseRef-BYNC-1.0`
+- Source files: `SPDX-License-Identifier: LicenseRef-PerryLink-BYNC-1.0`
 - npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
 - Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
-- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-BYNC-1.0"` with `license-files = ["LICENSE"]`
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-PerryLink-BYNC-1.0"` with `license-files = ["LICENSE"]`
 
 ### 4. Do not
 
@@ -149,9 +151,11 @@ rights. This License cannot override those platform terms.
 - GPLNC-1.0, AGPLNC-1.0, and MPLNC-1.0 were previously used by PerryLink
   for earlier revisions of this family on 2026-12-20; those revisions are
   superseded by the current files and remain in the repositories' git history.
-  This is the PerryLink edition of these licenses. Other community licenses
-  that use the names GPLNC or AGPLNC are unrelated; use the canonical URLs in
-  [See also](#see-also) and include the full license text with any copy.
+  This is the PerryLink edition of these licenses; unrelated projects use the
+  short names GPLNC and AGPLNC for different license texts and their own
+  LicenseRef identifiers. Cite this edition by its full URL and its unique
+  `LicenseRef-PerryLink-...` identifier, and include the full license text with
+  any copy.
 - The base legal text is Creative Commons Attribution 4.0 International (CC BY 4.0), dedicated to the public domain under CC0 1.0; Creative Commons is not a party to this License and has not endorsed it.
 - Creative Commons advises against using its licenses for software; this adaptation is offered for works where attribution-only terms are wanted.
 - The License Steward is PerryLink (https://github.com/PerryLink) or a
